@@ -1,0 +1,6 @@
+check,values,p_value
+Sample ratio (50/50): users per arm,"21,098 vs 20,902",0.33887923920748797
+"City mix balance (chi-square, 4x2)",see city table,0.4924894781041237
+"Signup date (days, Welch t)",16.4 vs 13.4,0.008847049709197528
+Pre-launch orders per user (Welch t),3.408 vs 3.414,0.8256813902954212
+Pre-launch night orders per user (Welch t),0.0000 vs 0.0000,
